@@ -1,0 +1,147 @@
+#header h1 sup,
+#header .button,
+#header .landmark,
+#header .logo {
+  display: none;
+}
+
+#inner.wrapper {
+  margin: 0em 4%;
+}
+
+#outer.wrapper,
+#main,
+.listbox .index,
+.work.own,
+.thread .even {
+  background: #F2EFEA;
+}
+
+#header .heading {
+  height: 15em;
+}
+
+#header {
+  background-color: #F2EFEA;
+  background-image: url("https://raw.githubusercontent.com/MRenaR3/imagenes_generales/refs/heads/main/dwarf-lilac-6304722_960_720.jpg");
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: cover;
+  border-bottom: 2px solid #7a678a;
+}
+
+#header .heading a {
+  color: #fff;
+  padding-left: 1em;
+}
+
+#header .primary {
+  background: none;
+  box-shadow: none;
+}
+
+#greeting {
+  background: none;
+  margin-right: 0em;
+  position: absolute;
+  right: 0em;
+  top: 18.5em;
+}
+
+#header .primary li:not(.search),
+#header .primary li a,
+#greeting li,
+#greeting li a {
+  color: #FFF !important;
+  background: #b7a9c9;
+  border-top-left-radius: 50%;
+}
+
+#header .primary li:not(.search),
+#greeting li {
+  border: 1px solid #7a678a;
+}
+
+#greeting .dropdown .menu li {
+  margin: 0 0.125em !important;
+}
+
+#greeting .menu {
+  width: 16em;
+}
+
+#greeting .icon img {
+  box-shadow: 0 0 5px #000;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+#footer {
+  border-color: #7a678a;
+  background: #d6cfe3;
+}
+
+.splash .favorite li:nth-of-type(odd) a {
+  background: #e3ddeb;
+}
+
+#workskin h2,
+.system .latest h3,
+.splash .module h3,
+.system .tweets h3 {
+  color: #7a678a;
+}
+
+.splash .favorite li:nth-of-type(odd) a:hover,
+.splash .favorite li:nth-of-type(odd) a:focus,
+a.tag:hover,
+a.tag:focus,
+#dashboard a:hover,
+#dashboard a:focus,
+#dashboard .current,
+#header .dropdown .menu a:hover,
+#header .dropdown .menu a:focus {
+  background: #b7a9c9 !important;
+  color: #fff !important;
+}
+
+#header .actions a:hover,
+#header .actions a:focus,
+#header .dropdown:hover a,
+#header .open a,
+#header .dropdown .menu a,
+#header .dropdown .menu,
+#greeting .dropdown .menu,
+#greeting .dropdown .menu a {
+  background: #e3ddeb !important;
+  color: #000 !important;
+}
+
+#dashboard,
+#dashboard.own {
+  background: #f5f3f7;
+  color: #000;
+  border: 2px solid #7a678a;
+  box-shadow: 0 0 2px #000;
+}
+
+#header .dropdown .menu,
+#greeting .dropdown .menu {
+  border: 1px solid #7a678a;
+}
+
+#header .dropdown .menu li,
+#greeting .current,
+#greeting .dropdown:hover li,
+#greeting .dropdown:focus li {
+  box-shadow: none;
+  background: #f5f3f7 !important;
+  color: #000 !important;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+#header h2 {
+  background-color: #b7a9c9 !important;
+}
